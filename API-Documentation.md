@@ -105,6 +105,9 @@ Optional query parameters:
 - `genreId`: only movies of this genre
 - `directorId`: only movies by this director
 - `search`: matches the title, genre, director name or actor name, for example `?search=nolan`
+- `limit`: the most movies to return, a whole number from 1 to 100, for example `?limit=5`. Anything else returns `400`.
+
+Filters can be combined, for example `GET /api/movies?genreId=1&limit=3`.
 
 Response `200`:
 
